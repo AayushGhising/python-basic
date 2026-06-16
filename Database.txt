@@ -1,0 +1,45 @@
+Database
+----------
+DMBS(Database Management System)
+MongoDB, NoSQL, SQLite, Cassandra, FileDB (Excel, JSON),...
+
+RDBMS(Relational Database Management System)
+- MySQL,
+- MSSQL Server (Microsoft SQL Server)
+- PgSQL (Postgres SQL)
+- Oracle
+
+SQL Connect with Python
+-----------------------
+Table Creation
+Data Insert, Update, Delete, Read
+
+Basic Analysis -> Where (Clause), And, Or, Between, In, Like (Operators)
+
+
+Database Create
+-> Create Table (Entity/Entities)
+	-> Columns (Attributes)
+	-> Rows (Tuple)
+	-> Data (Information)
+Column_name data_type constraints
+
+Constraints (Used for data validation -> Data Integrity)
+-----------
+Primary Key
+Foreign Key
+Null
+Not Null
+Unique
+Check
+
+- Data integrity is data security but data security is not data integrity?
+- Difference between primary key and unique key?
+
+
+In SQLite
+Integer
+text -> string
+real -> float
+BLOB -> To Store Binary File
+ 
